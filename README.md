@@ -1,6 +1,6 @@
-<img width="987" height="370" alt="Screenshot 2026-12-10 191535" src="https://github.com/user-attachments/assets/f5f73d4b-af8c-4746-bb4c-e91ba2c015bd" /><img width="1002" height="397" alt="image" src="https://github.com/user-attachments/assets/03a4932d-43d3-436c-a3f5-12513ddcfcd1" /># Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
+# Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
-## DATE: 
+## DATE:10/12/2026 
 
 ## AIM:
 ###   To determine & simulate the displacement & velocity analysis for the given slider crank mechanism. 
@@ -27,9 +27,9 @@
 ## Output
 
 <img width="972" height="507" alt="Screenshot 2026-12-10 191714" src="https://github.com/user-attachments/assets/1e39fc29-3e4a-4c90-8ff0-64253a620f26" />
-<img width="957" height="647" alt="Screenshot 2026-caf5" />
 <img width="885" height="680" alt="Screenshot 2026-12-10 191555" src="https://github.com/user-attachments/assets/45f8ed2e-9785-4eff-8e20-eb99e0ed8527" />
-12-10 191800" src="https://github.com/user-attachments/assets/1003ff98-a383-4015-9919-a5b08491
+<img width="981" height="655" alt="image" src="https://github.com/user-attachments/assets/e13aa3a3-48e0-4e17-bb97-a46c2d080355" />
+
 ### Name:M.Kalaiyarasan
 ### Register Number: 26018816
 
