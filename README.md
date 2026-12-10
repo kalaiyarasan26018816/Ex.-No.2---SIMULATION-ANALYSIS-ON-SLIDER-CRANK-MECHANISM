@@ -25,11 +25,11 @@
 <img width="1002" height="397" alt="Screenshot 2026-12-10 191833" src="https://github.com/user-attachments/assets/53e0b64c-ce3d-4bfb-9294-1f1ef66c1602" />
 
 ## Output
-![Uploading Screenshot 2026-12-10 191555.png…]()
-![Uploading Screenshot 2026-12-10 191714.png…]()
 
-![Uploading Screenshot 2026-12-10 191800.png…]()
-
+<img width="972" height="507" alt="Screenshot 2026-12-10 191714" src="https://github.com/user-attachments/assets/1e39fc29-3e4a-4c90-8ff0-64253a620f26" />
+<img width="957" height="647" alt="Screenshot 2026-caf5" />
+<img width="885" height="680" alt="Screenshot 2026-12-10 191555" src="https://github.com/user-attachments/assets/45f8ed2e-9785-4eff-8e20-eb99e0ed8527" />
+12-10 191800" src="https://github.com/user-attachments/assets/1003ff98-a383-4015-9919-a5b08491
 ### Name:M.Kalaiyarasan
 ### Register Number: 26018816
 
